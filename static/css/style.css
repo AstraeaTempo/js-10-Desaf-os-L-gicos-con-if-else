@@ -1,0 +1,36 @@
+/* Resetear estilos css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(192, 192, 192);
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2b2b66;
+    padding: 15px;
+    color: #fff;
+}
+
+.container {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+button {
+    background-color: #8484af;
+    margin: 5px;
+    width: 250px;
+    height: 40px;
+    border-radius: 20px;
+}
